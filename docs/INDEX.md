@@ -24,7 +24,7 @@ Os valores deste projeto para as variáveis das regras do skill.
 |---|---|---|
 | Começar, retomar ou encerrar uma sessão; propor, implementar e registrar um item; commit; planos | O skill `regras-de-projeto` (pré-requisito, no [AGENTS.md](../AGENTS.md)) | Sim |
 | Visão para quem usa o sistema e histórico de versões lançadas | [README.md](../README.md) e [CHANGELOG.md](../CHANGELOG.md) | Sim |
-| Regras de trabalho próprias deste projeto (opcional) | `CUSTOM-RULES.md` | Não |
+| Regras de trabalho próprias deste projeto (opcional) | [CUSTOM-RULES.md](CUSTOM-RULES.md) | Sim |
 | Validar um item | "Validação", nos "Dados do plano" de cada plano (veja [Planos](#planos)) | Sim |
 | Mexer em `src/domain` | [ARCHITECTURE.md, 2](ARCHITECTURE.md#2-domain) (checklist: 2.4) | Sim |
 | Mexer em `src/application` | [ARCHITECTURE.md, 3](ARCHITECTURE.md#3-application) (checklist: 3.4) | Sim |
@@ -71,7 +71,7 @@ Os valores deste projeto para as variáveis das regras do skill.
 | [LOG.md](LOG.md) | Uma entrada por sessão que teve trabalho fora dos planos, com o "Ao retomar" | Ao começar ou retomar uma sessão |
 | [PENDING.md](PENDING.md) | Pendências e pontos em aberto que não são de nenhum plano | Ao tocar o assunto de uma pendência |
 | [BUSINESS-RULES.md](BUSINESS-RULES.md) | Regras de negócio que valem sempre | Antes de propor ou mudar uma regra do sistema |
-| `CUSTOM-RULES.md` | Regras de trabalho próprias do projeto (prevalecem sobre o skill; opcional) | Antes de qualquer trabalho, no início de toda sessão |
+| [CUSTOM-RULES.md](CUSTOM-RULES.md) | Regras de trabalho próprias do projeto (prevalecem sobre o skill; opcional) | Antes de qualquer trabalho, no início de toda sessão |
 | [PROGRESS.md](PROGRESS.md) | Avanço do projeto inteiro: todos os planos e o registro geral, com a linha do dia | No fim da sessão |
 | [PROGRESS.xlsx](PROGRESS.xlsx) | Painel com gráficos do projeto inteiro (opcional) | Só quando o usuário pedir |
 

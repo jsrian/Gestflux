@@ -16,6 +16,11 @@ dist-ssr
 .env
 !.env.example
 
+# Arquivos do Claude: ficam só no computador de cada pessoa
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

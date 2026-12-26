@@ -7,6 +7,16 @@ regras: skill `regras-de-projeto`, references/documents.md, seção 12, e refere
 
 ## Histórico
 
+### Arquivos do Claude fora do repositório (25/12/2026)
+- **Origem:** pedido do usuário.
+- **Alterado:** o `.gitignore` passou a ignorar `.claude/`, `CLAUDE.md` e `CLAUDE.local.md`. O `CLAUDE.md` continua no
+  computador de quem o usa, e o `AGENTS.md` continua no repositório.
+- **Removido:** `CLAUDE.md` do repositório.
+- **Decisões do usuário:** não versionar os arquivos do Claude. O skill prevê o `CLAUDE.md` versionado, com `@AGENTS.md`;
+  sem ele, quem clonar o projeto e usar o Claude Code precisa criar o arquivo.
+- **Regras novas ou alteradas:** [CUSTOM-RULES.md](CUSTOM-RULES.md) (primeira regra).
+- **Arquivos:** novo `docs/CUSTOM-RULES.md`; alterados `.gitignore` e `docs/INDEX.md`; retirado do git `CLAUDE.md`.
+
 ### Montagem do padrão de projetos (25/12/2026)
 - **Origem:** pedido do usuário para aplicar o padrão do skill `regras-de-projeto` ao repositório.
 - **Adicionado:** instruções para agentes de IA, changelog, modelo de PR, documentos de `docs/` e o plano
